@@ -1,0 +1,10 @@
+# Lần 1 (exports/before, 6 ZIP). Số lỗi = lỗi đã xác nhận trong qc/review_log.csv, mẫu số tính riêng từng tầng.
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 40}      # c1 140-147 (8), c2 56-79 (24), c2 118-125 (8)
+  - {name: A_track_metadata, sample_n: 3, confirmed_errors: 1}        # c2 thiếu driver_id
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 400, systemic: true}   # c1 + c2: không group (+13/26 điểm thiếu trên ảnh LaPa)
+  - {name: A_face_boxes, sample_n: 12, confirmed_errors: 8}           # c1 thiếu 4 box face, c2 face_uid rỗng 4 box
+  - {name: B_events, sample_n: 9, confirmed_errors: 7, critical_unresolved: 0}
+permission_ok: true
+reference_ok: false
+review_complete: false
