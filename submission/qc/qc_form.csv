@@ -1,55 +1,55 @@
 layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
-A,A1,g01-c1,,,,,,,68483fe04394
-A,A2,g01-c1,,,,,,,68483fe04394
-A,A3,g01-c1,,,,,,,68483fe04394
-A,A4,g01-c1,,,,,,,68483fe04394
-A,A5,g01-c1,,,,,,,68483fe04394
-A,A6,g01-c1,,,,,,,68483fe04394
-A,A7,g01-c1,,,,,,,68483fe04394
-A,A8,g01-c1,,,,,,,68483fe04394
-B,B1,g01-c1,,,,,,,68483fe04394
-B,B2,g01-c1,,,,,,,68483fe04394
-B,B3,g01-c1,,,,,,,68483fe04394
-B,B4,g01-c1,,,,,,,68483fe04394
-B,B5,g01-c1,,,,,,,68483fe04394
-B,B6,g01-c1,,,,,,,68483fe04394
-B,B7,g01-c1,,,,,,,68483fe04394
-A,A6,g01-c1r,,,,,,,68483fe04394
+A,A1,g01-c1,,pass,,check after: 0 SCHEMA_ENUM / MULTIPLE_DRIVER; 1 track face_state mỗi clip,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A2,g01-c1,,pass,,đồng thuận A-D: eye_left/right/eye agreement 1.0 (agreement.json); frame 0/200/420 đã xem,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A3,g01-c1,,n/a,,video c1 không có kính/khẩu trang,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A4,g01-c1,,pass,,clips.csv modality=synthetic_rgb,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A5,g01-c1,,pass,,"check after: 0 UNKNOWN_NO_REASON; c1 140-147 asymmetric, c1 468-479 partial_event",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A6,g01-c1,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / OUTSIDE_REASON; 4 face x 50 điểm, cùng group",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A7,g01-c1,,pass,,"A vs D: 147/150 điểm trong 5 px, NME 0.006; songmui 12/13 phân xử theo A (chóp = đáy nét U)",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A8,g01-c1,,pass,,"driver_id=drv-g01, face_uid <clip>-drv; permission_ref có trong clips.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B1,g01-c1,,pass,,check after: 0 EVENT_RANGE,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B2,g01-c1,,pass,,check after: 0 EVENT_DURATION error (16/30/30 frame); c1 468-479 partial -> pending,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B3,g01-c1,,pass,,A vs D: 3/3 event khớp biên chính xác (start_err=end_err=0),AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B4,g01-c1,,pass,,check after: 0 EVENT_STATE_CONFLICT,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B5,g01-c1,,pass,,check after: 0 EVENT_OVERLAP,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B6,g01-c1,,pass,,partial_event 468-479 pending,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B7,g01-c1,,pass,,"normalized/ sinh từ exports/after (6 ZIP), guideline dms-lab-v1.1, annotation_version trong issues.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A6,g01-c1r,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / OUTSIDE_REASON; 4 face x 50 điểm, cùng group",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 A,A7,g01-c1r,,,,,,,68483fe04394
-A,A8,g01-c1r,,,,,,,68483fe04394
-A,A1,g01-c2,,,,,,,68483fe04394
-A,A2,g01-c2,,,,,,,68483fe04394
-A,A3,g01-c2,,,,,,,68483fe04394
-A,A4,g01-c2,,,,,,,68483fe04394
-A,A5,g01-c2,,,,,,,68483fe04394
-A,A6,g01-c2,,,,,,,68483fe04394
-A,A7,g01-c2,,,,,,,68483fe04394
-A,A8,g01-c2,,,,,,,68483fe04394
-B,B1,g01-c2,,,,,,,68483fe04394
-B,B2,g01-c2,,,,,,,68483fe04394
-B,B3,g01-c2,,,,,,,68483fe04394
-B,B4,g01-c2,,,,,,,68483fe04394
-B,B5,g01-c2,,,,,,,68483fe04394
-B,B6,g01-c2,,,,,,,68483fe04394
-B,B7,g01-c2,,,,,,,68483fe04394
-A,A6,g01-c2r,,,,,,,68483fe04394
+A,A8,g01-c1r,,pass,,"driver_id=drv-g01, face_uid <clip>-drv; permission_ref có trong clips.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A1,g01-c2,,pass,,check after: 0 SCHEMA_ENUM / MULTIPLE_DRIVER; 1 track face_state mỗi clip,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A2,g01-c2,,n/a,,không có bản gán độc lập c2 để đối chiếu ngưỡng 20/80 %; không có flag,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A3,g01-c2,,n/a,,video c2 không có kính/khẩu trang,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A4,g01-c2,,pass,,clips.csv modality=simulated_gray (không gọi là NIR),AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A5,g01-c2,,pass,,"check after: 0 UNKNOWN_NO_REASON; c1 140-147 asymmetric, c1 468-479 partial_event",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A6,g01-c2,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / OUTSIDE_REASON; 4 face x 50 điểm, cùng group",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A7,g01-c2,,pass,,overlay 3 ảnh tổng hợp: điểm nằm trên lông mày/mắt/mũi/môi,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A8,g01-c2,,pass,,"driver_id=drv-g01, face_uid <clip>-drv; permission_ref có trong clips.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B1,g01-c2,,pass,,check after: 0 EVENT_RANGE,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B2,g01-c2,,pass,,check after: 0 EVENT_DURATION error (16/30/30 frame); c1 468-479 partial -> pending,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B3,g01-c2,,pass,,event khớp state (0 EVENT_STATE_CONFLICT); không có bản độc lập,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B4,g01-c2,,pass,,check after: 0 EVENT_STATE_CONFLICT,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B5,g01-c2,,pass,,check after: 0 EVENT_OVERLAP,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B6,g01-c2,,pass,,"track outside 118-125, không kéo nhãn qua",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B7,g01-c2,,pass,,"normalized/ sinh từ exports/after (6 ZIP), guideline dms-lab-v1.1, annotation_version trong issues.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A6,g01-c2r,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / OUTSIDE_REASON; 4 face x 50 điểm, cùng group",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 A,A7,g01-c2r,,,,,,,68483fe04394
-A,A8,g01-c2r,,,,,,,68483fe04394
-A,A1,g01-c3,,,,,,,68483fe04394
-A,A2,g01-c3,,,,,,,68483fe04394
-A,A3,g01-c3,,,,,,,68483fe04394
-A,A4,g01-c3,,,,,,,68483fe04394
-A,A5,g01-c3,,,,,,,68483fe04394
-A,A6,g01-c3,,,,,,,68483fe04394
-A,A7,g01-c3,,,,,,,68483fe04394
-A,A8,g01-c3,,,,,,,68483fe04394
-B,B1,g01-c3,,,,,,,68483fe04394
-B,B2,g01-c3,,,,,,,68483fe04394
-B,B3,g01-c3,,,,,,,68483fe04394
-B,B4,g01-c3,,,,,,,68483fe04394
-B,B5,g01-c3,,,,,,,68483fe04394
-B,B6,g01-c3,,,,,,,68483fe04394
-B,B7,g01-c3,,,,,,,68483fe04394
-A,A6,g01-c3r,,,,,,,68483fe04394
+A,A8,g01-c2r,,pass,,"driver_id=drv-g01, face_uid <clip>-drv; permission_ref có trong clips.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A1,g01-c3,,pass,,check after: 0 SCHEMA_ENUM / MULTIPLE_DRIVER; 1 track face_state mỗi clip,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A2,g01-c3,,n/a,,không có bản gán độc lập c3 để đối chiếu ngưỡng 20/80 %; không có flag,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A3,g01-c3,,pass,,"c3: khẩu trang -> mouth occluded, event unknown + review_reason=occlusion (unknown.csv 70-99, 164-177, 217-246, 349-381)",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A4,g01-c3,,pass,,clips.csv modality=synthetic_rgb,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A5,g01-c3,,pass,,"check after: 0 UNKNOWN_NO_REASON; c1 140-147 asymmetric, c1 468-479 partial_event",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A6,g01-c3,,pass,VISIBILITY_MIN-bac52473f4,"check after: 0 BAD_GROUP / MISSING_POINT_ID / OUTSIDE_REASON; 4 face x 50 điểm, cùng group",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A7,g01-c3,,pass,,"overlay 3 ảnh: mask -> môi outside, tay -> mắt trái occluded, kính râm -> 2 mắt outside",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A8,g01-c3,,pass,,"driver_id=drv-g01, face_uid <clip>-drv; permission_ref có trong clips.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B1,g01-c3,,pass,,check after: 0 EVENT_RANGE,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B2,g01-c3,,pass,,check after: 0 EVENT_DURATION error (16/30/30 frame); c1 468-479 partial -> pending,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B3,g01-c3,,pass,,"yawn 282-311 = 30 frame, khớp mouth=yawn",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B4,g01-c3,,pass,,check after: 0 EVENT_STATE_CONFLICT,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B5,g01-c3,,pass,,check after: 0 EVENT_OVERLAP,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B6,g01-c3,,pass,,"event unknown khi bị che, không nối qua unknown",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+B,B7,g01-c3,,pass,,"normalized/ sinh từ exports/after (6 ZIP), guideline dms-lab-v1.1, annotation_version trong issues.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
+A,A6,g01-c3r,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / OUTSIDE_REASON; 4 face x 50 điểm, cùng group",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 A,A7,g01-c3r,,,,,,,68483fe04394
-A,A8,g01-c3r,,,,,,,68483fe04394
+A,A8,g01-c3r,,pass,,"driver_id=drv-g01, face_uid <clip>-drv; permission_ref có trong clips.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394

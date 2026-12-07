@@ -1,8 +1,8 @@
 {
   "before": {
-    "decision": "Hold",
+    "decision": "Rework (batch)",
     "reasons": [
-      "no adjudicated reference / gold for the sample"
+      "systemic error found: A_landmark_points"
     ],
     "rates": {
       "A_state_frames": {
@@ -35,7 +35,7 @@
   "after": {
     "decision": "Hold",
     "reasons": [
-      "no adjudicated reference / gold for the sample"
+      "coverage insufficient or review not complete"
     ],
     "rates": {
       "A_state_frames": {
