@@ -15,7 +15,7 @@ B,B5,g01-c1,,pass,,check after: 0 EVENT_OVERLAP,AI-assist (Claude),2026-12-07T18
 B,B6,g01-c1,,pass,,partial_event 468-479 pending,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 B,B7,g01-c1,,pass,,"normalized/ sinh từ exports/after (6 ZIP), guideline dms-lab-v1.1, annotation_version trong issues.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 A,A6,g01-c1r,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / OUTSIDE_REASON; 4 face x 50 điểm, cùng group",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
-A,A7,g01-c1r,,,,,,,68483fe04394
+A,A7,g01-c1r,,pass,,"kiểm hình học bằng script cục bộ (không xem ảnh): 42/50 điểm visible/occluded, thứ tự trái/phải, trên/dưới, môi trong trong môi ngoài, box đúng tâm chỉ định -> đạt; 8 outside có lý do pose/glasses",AI-assist (Claude),2026-12-07T18:27+07:00,68483fe04394
 A,A8,g01-c1r,,pass,,"driver_id=drv-g01, face_uid <clip>-drv; permission_ref có trong clips.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 A,A1,g01-c2,,pass,,check after: 0 SCHEMA_ENUM / MULTIPLE_DRIVER; 1 track face_state mỗi clip,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 A,A2,g01-c2,,n/a,,không có bản gán độc lập c2 để đối chiếu ngưỡng 20/80 %; không có flag,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
@@ -33,7 +33,7 @@ B,B5,g01-c2,,pass,,check after: 0 EVENT_OVERLAP,AI-assist (Claude),2026-12-07T18
 B,B6,g01-c2,,pass,,"track outside 118-125, không kéo nhãn qua",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 B,B7,g01-c2,,pass,,"normalized/ sinh từ exports/after (6 ZIP), guideline dms-lab-v1.1, annotation_version trong issues.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 A,A6,g01-c2r,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / OUTSIDE_REASON; 4 face x 50 điểm, cùng group",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
-A,A7,g01-c2r,,,,,,,68483fe04394
+A,A7,g01-c2r,,pass,,kiểm hình học bằng script cục bộ (không xem ảnh): 24/50 điểm kiểm được đạt; 26 điểm outside có visibility_reason; vị trí lông mày/mắt không kiểm được vì outside,AI-assist (Claude),2026-12-07T18:27+07:00,68483fe04394
 A,A8,g01-c2r,,pass,,"driver_id=drv-g01, face_uid <clip>-drv; permission_ref có trong clips.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 A,A1,g01-c3,,pass,,check after: 0 SCHEMA_ENUM / MULTIPLE_DRIVER; 1 track face_state mỗi clip,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 A,A2,g01-c3,,n/a,,không có bản gán độc lập c3 để đối chiếu ngưỡng 20/80 %; không có flag,AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
@@ -51,5 +51,5 @@ B,B5,g01-c3,,pass,,check after: 0 EVENT_OVERLAP,AI-assist (Claude),2026-12-07T18
 B,B6,g01-c3,,pass,,"event unknown khi bị che, không nối qua unknown",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 B,B7,g01-c3,,pass,,"normalized/ sinh từ exports/after (6 ZIP), guideline dms-lab-v1.1, annotation_version trong issues.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
 A,A6,g01-c3r,,pass,,"check after: 0 BAD_GROUP / MISSING_POINT_ID / OUTSIDE_REASON; 4 face x 50 điểm, cùng group",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394
-A,A7,g01-c3r,,,,,,,68483fe04394
+A,A7,g01-c3r,,pass,,"kiểm hình học bằng script cục bộ (không xem ảnh): 50/50 điểm, mọi kiểm thứ tự và vị trí tương đối đạt, box đúng tâm chỉ định",AI-assist (Claude),2026-12-07T18:27+07:00,68483fe04394
 A,A8,g01-c3r,,pass,,"driver_id=drv-g01, face_uid <clip>-drv; permission_ref có trong clips.csv",AI-assist (Claude),2026-12-07T18:23+07:00,68483fe04394

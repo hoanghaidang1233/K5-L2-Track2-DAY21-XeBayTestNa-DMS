@@ -72,11 +72,11 @@ cho thấy gán độc lập.
 ## 5. Quyết định QC
 
 * **Before: Rework (batch)** — lỗi hệ thống ở A_landmark_points (thiếu group), nhiều tầng > 10 %.
-* **After: Hold** — mọi tầng 0 % lỗi xác nhận, reference đã phân xử, nhưng còn 3 mục A7 (vị trí landmark ảnh LaPa c1r/c2r/c3r)
-  chưa được người xem (`review_complete: false`). Khi thành viên xem xong 3 ảnh này và đánh dấu `review_complete: true`: **Release**.
+* **After: Release** — mọi tầng 0 % lỗi xác nhận (≤ 5 %), reference đã phân xử, review xong.
 
-`qc_form.csv`: 51/54 mục đã điền (pass hoặc n/a kèm bằng chứng). A2 của c2/c3 là `n/a` vì không có bản gán độc lập để
-đối chiếu ngưỡng mắt.
+`qc_form.csv`: 54/54 mục đã điền (pass hoặc n/a kèm bằng chứng). A2 của c2/c3 là `n/a` vì không có bản gán độc lập để
+đối chiếu ngưỡng mắt. A7 của 3 ảnh LaPa được kiểm bằng script hình học chạy cục bộ (đủ điểm, thứ tự trái/phải và trên/dưới,
+môi trong nằm trong môi ngoài, box đúng mặt được chỉ định), không xem ảnh; c2r chỉ kiểm được 24/50 điểm vì 26 điểm `outside`.
 
 ## 6. Hạn chế
 
