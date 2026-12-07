@@ -1,7 +1,7 @@
 # Báo cáo Day 21 · DMS — nhóm g01
 
-> Review và phân xử được thực hiện với trợ giúp của AI (Claude) trên dữ liệu tổng hợp; ảnh thật LaPa không gửi cho AI
-> nên A7 của 3 ảnh này do thành viên nhóm tự kiểm.
+> Review và phân xử được thực hiện với trợ giúp của AI (Claude) trên dữ liệu tổng hợp. Ảnh thật LaPa không gửi cho AI;
+> A7 của 3 ảnh này được kiểm bằng script hình học chạy cục bộ.
 
 ## 1. Phạm vi
 
