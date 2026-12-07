@@ -1,8 +1,8 @@
 {
   "before": {
-    "decision": "Hold",
+    "decision": "Rework (batch)",
     "reasons": [
-      "no adjudicated reference / gold for the sample"
+      "systemic error found: A_landmark_points"
     ],
     "rates": {
       "A_state_frames": {
@@ -33,9 +33,9 @@
     }
   },
   "after": {
-    "decision": "Hold",
+    "decision": "Release",
     "reasons": [
-      "no adjudicated reference / gold for the sample"
+      "every layer <= 5%, no unresolved critical/systemic issue, review complete"
     ],
     "rates": {
       "A_state_frames": {
@@ -63,6 +63,7 @@
         "confirmed_errors": 0,
         "rate": 0.0
       }
-    }
+    },
+    "caveat": "Decision on the checked sample only; not a product/Euro NCAP claim."
   }
 }
