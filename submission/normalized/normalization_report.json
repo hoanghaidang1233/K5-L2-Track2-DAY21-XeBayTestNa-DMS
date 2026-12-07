@@ -71,11 +71,11 @@
     },
     {
       "source": "day21-g01-landmark-g01-c2.zip!annotations.xml",
-      "task_id": 25,
+      "task_id": 54,
       "job_id": null,
       "segments": [
         [
-          25,
+          54,
           0,
           3
         ]
@@ -106,8 +106,8 @@
   "manifest_dir": "D:\\K5-L2-Track2-DAY21-XeBayTestNa-DMS\\data\\manifests",
   "manifest_sha256": {
     "clips.csv": "68483fe04394573ff2a9e460780261712337c4229d5a1d4c944f45c561cafa82",
-    "frame_map.csv": "d897a97bbfe98a8720ba7721eb84572c501342583092b033b64135c51f6ed42c",
-    "assignments.csv": "9a05986741b4008d4b50341d3d2ffcbacd0fe4e12426267af369e06577e75ee9"
+    "frame_map.csv": "743c919bef262601baa9fdd54480887087075ac7c4f4d99d6f6cac6929fee9b5",
+    "assignments.csv": "136ff4514da719476f1e2e42c9344f96e5b17f4306f13964da9e1933d0a7f23d"
   },
   "inputs": [
     {
@@ -124,9 +124,9 @@
     },
     {
       "source": "day21-g01-landmark-g01-c2.zip!annotations.xml",
-      "sha256": "ba27b1aad6523fb2839b22ae148c794f438dc1b9e16ed444f3bbb937aa0647b8",
+      "sha256": "cfb3187675c2069cac3740dd3d3e752997dc8a820fc348cbedb4def20d15f0c3",
       "kind": "images",
-      "task_id": 25,
+      "task_id": 54,
       "job_id": null,
       "task_name": "day21-g01-landmark-g01-c2",
       "frames": [

@@ -55,8 +55,8 @@
       },
       "A_face_boxes": {
         "n": 12,
-        "confirmed_errors": 4,
-        "rate": 0.3333333333333333
+        "confirmed_errors": 0,
+        "rate": 0.0
       },
       "B_events": {
         "n": 9,

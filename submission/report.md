@@ -23,7 +23,7 @@ Lỗi đã xác nhận (theo `qc/review_log.csv`, `qc/qc_summary.json`):
 | A_state_frames | 1440 frame | 40 | 2,8 % | 0 | 0 % |
 | A_track_metadata (driver_id) | 3 track | 1 | 33 % | 0 | 0 % |
 | A_landmark_points | 600 điểm | 400 | 66,7 % (hệ thống: thiếu group) | 0 | 0 % |
-| A_face_boxes | 12 box | 8 | 66,7 % | 4 | 33 % |
+| A_face_boxes | 12 box | 8 | 66,7 % | 0 | 0 % |
 | B_events | 9 đơn vị event | 7 | 77,8 % | 0 | 0 % |
 
 Lỗi lượt before theo clip: c1 9 error (BAD_GROUP 4, EVENT_STATE_CONFLICT 3, EVENT_DURATION 1, EYE_AGGREGATE 1);
@@ -63,16 +63,18 @@ vị trí điểm chóp mũi theo định nghĩa "chia đều từ đầu trên 
 
 ## 5. Quyết định QC
 
-Hiện tại: **Hold** (before và after). Lý do: chưa có reference đã phân xử giữa A và D (`reference_ok: false`), review chưa
-ký (`review_complete: false`), và c2 còn 4 box face thiếu `face_uid` (lỗi đã xác nhận, `check` không có luật cho trường này).
+Hiện tại: **Hold** (before và after). Lý do: chưa có reference đã phân xử giữa A và D (`reference_ok: false`) và review chưa
+ký (`review_complete: false`). Mọi tầng của lượt after đã ở 0 % lỗi xác nhận (c2 `face_uid` đã sửa).
 
-Sau khi phân xử xong và B sửa `face_uid`: tầng A_face_boxes về 0 % → nếu mọi tầng ≤ 5 % và review xong thì **Release**.
+Sau khi phân xử xong và reviewer ký: mọi tầng ≤ 5 % → **Release**.
 Lượt before, nếu đã có reference, sẽ là **Rework (batch)** vì lỗi group landmark có tính hệ thống và nhiều tầng > 10 %.
 
 ## 6. Hạn chế
 
 * Media tổng hợp (hoạt hình) không đại diện cho camera NIR trong xe; ảnh LaPa không có trạng thái visible/occluded gốc.
-* `check` chỉ đưa flag, không đo độ chính xác; `face_uid` rỗng không bị bắt (đã ghi thủ công trong review_log).
+* `check` chỉ đưa flag, không đo độ chính xác; `face_uid` rỗng không bị bắt (c2: phát hiện thủ công, ghi trong review_log
+  `MANUAL-c2-face_uid`; sửa bằng cách import nhãn after của B vào task 54 trên CVAT của A, điền `face_uid` qua API, export lại —
+  200 điểm c2 không đổi).
 * Mẫu số tầng event nhỏ (9) nên tỉ lệ biến động mạnh theo từng lỗi.
 * c3 không có lỗi xác nhận nên ZIP after của c3 là bản before giữ nguyên (không có thao tác sửa).
 * Group, `face_uid` ảnh LaPa và `visibility_reason=pose` của c1 được sửa qua CVAT API (không qua giao diện);

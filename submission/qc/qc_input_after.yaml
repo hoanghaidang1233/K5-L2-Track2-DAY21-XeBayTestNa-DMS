@@ -3,7 +3,7 @@ layers:
   - {name: A_state_frames, sample_n: 1440, confirmed_errors: 0}
   - {name: A_track_metadata, sample_n: 3, confirmed_errors: 0}
   - {name: A_landmark_points, sample_n: 600, confirmed_errors: 0}
-  - {name: A_face_boxes, sample_n: 12, confirmed_errors: 4}           # c2 face_uid còn rỗng (MANUAL-c2-face_uid, chờ B sửa)
+  - {name: A_face_boxes, sample_n: 12, confirmed_errors: 0}           # c2 face_uid đã điền (MANUAL-c2-face_uid fixed)
   - {name: B_events, sample_n: 9, confirmed_errors: 0, critical_unresolved: 0}
 permission_ok: true
 reference_ok: false      # chưa phân xử A vs D: gaze road/mirror c1, review_reason 468-479, songmui 12/13
