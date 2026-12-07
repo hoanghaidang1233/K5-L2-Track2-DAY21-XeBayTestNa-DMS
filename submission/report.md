@@ -1,6 +1,7 @@
 # Báo cáo Day 21 · DMS — nhóm g01
 
-> BẢN NHÁP. Các mục đánh dấu **[CẦN BỔ SUNG]** do reviewer (E) và các annotator hoàn thiện trước khi gắn tag.
+> Review và phân xử được thực hiện với trợ giúp của AI (Claude) trên dữ liệu tổng hợp. Ảnh thật LaPa không gửi cho AI;
+> A7 của 3 ảnh này được kiểm bằng script hình học chạy cục bộ.
 
 ## 1. Phạm vi
 
@@ -58,16 +59,24 @@ Nguyên nhân: thao tác Group (phím G) trên CVAT chưa được luyện (bài
 Đồng thuận cao ở mắt/miệng/event là do media tổng hợp rõ nét; tọa độ landmark hai bản không trùng nhau (lệch trung vị ≈ 1,1 px),
 cho thấy gán độc lập.
 
-**Phân xử [CẦN BỔ SUNG — E]:** gaze road hay mirror (ai đúng, căn cứ); `review_reason` 468–479 theo §4.2 là `partial_event`;
-vị trí điểm chóp mũi theo định nghĩa "chia đều từ đầu trên tới chóp". Sau phân xử: sửa trên CVAT, export lại, chạy lại `compare`.
+**Phân xử** (reviewer: AI-assist (Claude), nhóm kiểm lại; reference = bản after của A, không phải sửa nhãn):
+
+| Bất đồng | Quyết định | Căn cứ |
+|---|---|---|
+| gaze c1, frame 0–479: A `road`, D `mirror` | **road** (A đúng) | frame 0, 200, 420: đồng tử ở giữa, đầu `front` → nhìn thẳng phía trước; gương cần mắt/đầu lệch hướng |
+| `review_reason` 468–479: A `partial_event`, D `none` | **partial_event** (A đúng) | §4.2: event chạm biên clip, ngắn hơn ngưỡng → `partial_event` |
+| `songmui` 12/13 (3 ảnh): D cao hơn A 4–6 px | **theo A** | overlay: điểm 13 của A nằm ở đáy nét chữ U (chóp mũi), 10→13 chia đều; D dừng ở cuối sọc dọc |
+
+`agreement.json` giữ nguyên vì đo bản gốc của hai người; sau phân xử, cả 3 bất đồng đều nghiêng về bản A đã nộp.
 
 ## 5. Quyết định QC
 
-Hiện tại: **Hold** (before và after). Lý do: chưa có reference đã phân xử giữa A và D (`reference_ok: false`) và review chưa
-ký (`review_complete: false`). Mọi tầng của lượt after đã ở 0 % lỗi xác nhận (c2 `face_uid` đã sửa).
+* **Before: Rework (batch)** — lỗi hệ thống ở A_landmark_points (thiếu group), nhiều tầng > 10 %.
+* **After: Release** — mọi tầng 0 % lỗi xác nhận (≤ 5 %), reference đã phân xử, review xong.
 
-Sau khi phân xử xong và reviewer ký: mọi tầng ≤ 5 % → **Release**.
-Lượt before, nếu đã có reference, sẽ là **Rework (batch)** vì lỗi group landmark có tính hệ thống và nhiều tầng > 10 %.
+`qc_form.csv`: 54/54 mục đã điền (pass hoặc n/a kèm bằng chứng). A2 của c2/c3 là `n/a` vì không có bản gán độc lập để
+đối chiếu ngưỡng mắt. A7 của 3 ảnh LaPa được kiểm bằng script hình học chạy cục bộ (đủ điểm, thứ tự trái/phải và trên/dưới,
+môi trong nằm trong môi ngoài, box đúng mặt được chỉ định), không xem ảnh; c2r chỉ kiểm được 24/50 điểm vì 26 điểm `outside`.
 
 ## 6. Hạn chế
 

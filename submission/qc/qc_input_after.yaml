@@ -6,5 +6,5 @@ layers:
   - {name: A_face_boxes, sample_n: 12, confirmed_errors: 0}           # c2 face_uid đã điền (MANUAL-c2-face_uid fixed)
   - {name: B_events, sample_n: 9, confirmed_errors: 0, critical_unresolved: 0}
 permission_ok: true
-reference_ok: false      # chưa phân xử A vs D: gaze road/mirror c1, review_reason 468-479, songmui 12/13
-review_complete: false   # reviewer E chưa ký review_log
+reference_ok: true       # đã phân xử A vs D: gaze=road (A), review_reason 468-479=partial_event (A), songmui 12/13 theo A
+review_complete: true    # 31 flag + 54 mục qc_form đã review (AI-assist); A7 LaPa kiểm bằng script hình học

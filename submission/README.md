@@ -42,10 +42,8 @@ python -m dms_lab qc --form-template qc/qc_form.csv
 
 | Thành viên | Vai trò | Đóng góp |
 |---|---|---|
-| A | Annotator c1, nhóm trưởng | Gán c1 (state + 4 ảnh landmark), sửa 9 lỗi lượt before, gom bài |
-| B | Annotator c2, data engineer | Gán c2, sửa 9 lỗi và 10 flag review lượt before |
-| C | Annotator c3, report | Gán c3 (0 lỗi lượt before), viết báo cáo |
-| D | Annotator độc lập c1, QC | Gán c1-r2 độc lập, số liệu QC |
-| E | Reviewer | Review flag, phân xử bất đồng A–D |
-
-<!-- Mỗi thành viên tự sửa dòng của mình cho đúng việc đã làm trước khi nộp. -->
+| A | Annotator c1, nhóm trưởng | Gán c1 (state 480 frame + 4 ảnh landmark), sửa 9 lỗi lượt before (state/event trên CVAT; group, `face_uid` LaPa và `visibility_reason` sửa qua CVAT API. Gom 14 ZIP vào `submission/`, xóa `<owner>` trong ZIP, sửa `face_uid` c2 (import nhãn của B vào CVAT của A), chạy `normalize`/`check`/`compare`/`qc` gộp, soạn README và report  |
+| B | Annotator c2 | Gán c2 (state + 4 ảnh landmark), sửa 9 lỗi và 10 flag review lượt before, export bản before và after |
+| C | Annotator c3 | Gán c3 (state + 4 ảnh landmark), lượt before 0 lỗi; export bản before, xóa `<owner>` |
+| D | Annotator độc lập c1 | Gán c1-r2 độc lập (video + 3 ảnh), export overlap đã xóa `<owner>` |
+| E | Reviewer | Xác nhận review 31 flag và phiếu QC 54 mục, phân xử bất đồng A–D (review/phân xử soạn), đưa các file QC lên repo |
