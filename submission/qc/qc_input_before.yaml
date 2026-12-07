@@ -6,5 +6,5 @@ layers:
   - {name: A_face_boxes, sample_n: 12, confirmed_errors: 8}           # c1 thiếu 4 box face, c2 face_uid rỗng 4 box
   - {name: B_events, sample_n: 9, confirmed_errors: 7, critical_unresolved: 0}
 permission_ok: true
-reference_ok: true       # cùng phân xử A vs D như lượt after
-review_complete: true    # 29 flag lượt before đã xem (qc/review_log.csv)
+reference_ok: false
+review_complete: false
